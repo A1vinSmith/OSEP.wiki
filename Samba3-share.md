@@ -10,3 +10,12 @@ sudo nano /etc/samba/smb.conf
  browseable = yes
  read only = no
 ```
+
+```bash
+sudo smbpasswd -a kali
+sudo systemctl start smbd
+sudo systemctl start nmbd
+
+mkdir /home/kali/data
+chmod -R 777 /home/kali/data
+```
