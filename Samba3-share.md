@@ -13,7 +13,7 @@ sudo nano /etc/samba/smb.conf
 ```
 
 ```bash
-sudo smbpasswd -a kali
+sudo smbpasswd -a kali(username)
 sudo systemctl start smbd
 sudo systemctl start nmbd
 
