@@ -1,4 +1,5 @@
-# At Kali as server
+# Start
+### At Kali as server
 ```bash
 sudo apt install samba
 sudo mv /etc/samba/smb.conf /etc/samba/smb.conf.old
@@ -21,9 +22,14 @@ mkdir /home/kali/data
 chmod -R 777 /home/kali/data
 ```
 
-# At Windows as client
+### At Windows as client
 ```
 run
 
 \\10.x.x.x\
+```
+
+# Shutdown
+```bash
+sudo systemctl stop smbd nmbd
 ```
