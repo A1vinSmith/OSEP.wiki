@@ -29,3 +29,8 @@ Password Hunting – SAM and SYSTEM Files
 Hunting for SAM and SYSTEM Backups
 Dumping Password Hashes from the Backup SAM and SYSTEM Files
 Performing a Pass-the-Hash Attack to get an Administrator Shell
+
+### Default LMHASH
+`aad3b435b51404eeaad3b435b51404ee`
+
+It can be left as empty normally.
