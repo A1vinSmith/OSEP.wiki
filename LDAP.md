@@ -10,3 +10,7 @@ ldapsearch -H ldap://dc.absolute.htb -Y GSSAPI -b "cn=users,dc=absolute,dc=htb" 
 ``` 
 
 # CrackMapExec
+```bash
+crackmapexec ldap $IP -u d.klay -p 'Darkmoonsky248girl' -k --users
+faketime '2023-11-20 19:16:00' crackmapexec smb $IP -u svc_smb -p 'AbsoluteSMBService123!' -k
+```
