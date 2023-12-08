@@ -11,7 +11,12 @@ ldapsearch -H ldap://dc.absolute.htb -Y GSSAPI -b "cn=users,dc=absolute,dc=htb" 
 ``` 
 
 ```bash
-ldapsearch -H ldap://support.htb -x -b "dc=support,dc=htb" -D "support\ldap" -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz'
+ldapsearch -H ldap://support.htb -x -b "dc=support,dc=htb" -D "support\ldap" -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' | less
+```
+
+# windapsearch
+```bash
+/home/alvin/Tools/Windows/AD/windapsearch/windapsearch.py -d support.htb -u 'support\ldap' -p 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' --dc-ip $IP --full -U 
 ```
 
 # CrackMapExec
