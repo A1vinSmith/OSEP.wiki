@@ -1,4 +1,5 @@
 Checking the HTB windows Absolute.
+OR OSCP WIKI https://github.com/A1vinSmith/OSCP-PWK/wiki/LDAP
 
 ***
 
@@ -8,6 +9,10 @@ Checking the HTB windows Absolute.
 ```bash
 ldapsearch -H ldap://dc.absolute.htb -Y GSSAPI -b "cn=users,dc=absolute,dc=htb" 'user' 'description'
 ``` 
+
+```bash
+ldapsearch -H ldap://support.htb -x -b "dc=support,dc=htb" -D "support\ldap" -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz'
+```
 
 # CrackMapExec
 ```bash
