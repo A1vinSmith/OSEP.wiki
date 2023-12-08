@@ -2,6 +2,8 @@ Checking the HTB windows Absolute and Support.
 
 OR OSCP WIKI https://github.com/A1vinSmith/OSCP-PWK/wiki/LDAP
 
+OR GUI https://directory.apache.org/studio/
+
 ***
 
 # ldapsearch
