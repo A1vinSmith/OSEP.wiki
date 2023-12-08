@@ -1,4 +1,5 @@
-Checking the HTB windows Absolute.
+Checking the HTB windows Absolute and Support.
+
 OR OSCP WIKI https://github.com/A1vinSmith/OSCP-PWK/wiki/LDAP
 
 ***
