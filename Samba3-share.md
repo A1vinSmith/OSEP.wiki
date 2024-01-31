@@ -29,7 +29,7 @@ sudo nano /etc/samba/smb.conf
 
 ##### Start the service after set up conf
 ```bash
-sudo smbpasswd -a kali(username for kali)
+sudo smbpasswd -a kali(password for the active user, default is kali)
 sudo systemctl start smbd
 sudo systemctl start nmbd
 
