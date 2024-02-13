@@ -6,3 +6,6 @@
 
 ### More
 * https://erev0s.com/blog/ssh-local-remote-and-dynamic-port-forwarding-explain-it-i-am-five/#dynamic-port-forwarding
+
+### MSF
+* https://www.offsec.com/metasploit-unleashed/proxytunnels/
