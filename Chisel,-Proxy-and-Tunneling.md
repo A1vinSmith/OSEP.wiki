@@ -3,3 +3,6 @@
 
 ### Steps
 * https://trojand.com/cheatsheet/Network/Connections/SSH_Tunneling.html
+
+### More
+* https://erev0s.com/blog/ssh-local-remote-and-dynamic-port-forwarding-explain-it-i-am-five/#dynamic-port-forwarding
