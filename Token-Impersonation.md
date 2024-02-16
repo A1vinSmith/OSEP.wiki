@@ -2,3 +2,8 @@
 * https://xedex.gitbook.io/internalpentest/internal-pentest/active-directory/post-compromise-attacks/token-impersonation
 * https://juggernaut-sec.com/lateral-movement-token-impersonation/
 * https://hunter2.gitbook.io/darthsidious/privilege-escalation/token-impersonation
+
+```bash msf
+load incognito
+list_tokens -u
+```
