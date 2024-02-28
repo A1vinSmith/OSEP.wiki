@@ -9,3 +9,6 @@
 
 ### MSF
 * https://www.offsec.com/metasploit-unleashed/proxytunnels/
+
+# Ligolo-Ng
+* https://arth0s.medium.com/ligolo-ng-pivoting-reverse-shells-and-file-transfers-6bfb54593fa5
