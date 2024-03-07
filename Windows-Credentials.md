@@ -1,5 +1,5 @@
+* https://book.hacktricks.xyz/windows-hardening/stealing-credentials/credentials-mimikatz
 * https://juggernaut-sec.com/password-hunting/
-
 
 Password Hunting – Unattend.xml
 
