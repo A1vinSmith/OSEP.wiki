@@ -7,3 +7,5 @@
 load incognito
 list_tokens -u
 ```
+
+`ps & migrate` if needed
