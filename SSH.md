@@ -19,6 +19,6 @@ ssh -i id_rsa root@$IP
 ```
 
 # Tunneling
-I sense it's better to use ligolo-ng first then tunneling if needed.
+I sense it's better to use ligolo-ng first then port-forwarding if needed.
 
 * https://github.com/A1vinSmith/OSCP-PWK/wiki/SSH-&-Chisel-&-Pivoting
