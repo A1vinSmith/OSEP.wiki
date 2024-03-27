@@ -1,7 +1,11 @@
 # Bypass execution policy
 ```cmd
 powershell -exec bypass
+
+-enc or ps1
 ```
+
+* https://book.hacktricks.xyz/windows-hardening/basic-powershell-for-pentesters
 
 ```powershell
 PS C:\Users\Offsec> Get-ExecutionPolicy
