@@ -5,6 +5,7 @@ powershell -exec bypass
 -enc or ps1
 ```
 
+* `-ExecutionPolicy` is the abbr of `-exec`
 * https://book.hacktricks.xyz/windows-hardening/basic-powershell-for-pentesters
 
 ```powershell
