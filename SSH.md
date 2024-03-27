@@ -22,3 +22,7 @@ ssh -i id_rsa root@$IP
 I sense it's better to use ligolo-ng first then port-forwarding if needed.
 
 * https://github.com/A1vinSmith/OSCP-PWK/wiki/SSH-&-Chisel-&-Pivoting
+
+# Spying
+Spying on ssh password using `strace`. 
+* https://medium.com/@deboj88/spaying-on-ssh-password-using-strace-7465ede0a5cc
