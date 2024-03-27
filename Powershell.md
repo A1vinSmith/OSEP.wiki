@@ -19,5 +19,8 @@ PS C:\Tools> Import-Module .\PowerView.ps1
 * https://github.com/A1vinSmith/PEN-300/blob/main/18/18.2/README.md#create-another-rdp-admin-is-much-easier
 * https://www.tutorialspoint.com/how-to-add-the-user-to-the-local-administrators-group-using-powershell
 
+### Enable RDP if needed
+* https://pureinfotech.com/enable-remote-desktop-command-prompt-windows-10/
+
 # Others
 OSEP-Snippets repo provides the process of hollowing which for me, is mainly used together with powershell.
