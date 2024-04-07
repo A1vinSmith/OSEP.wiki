@@ -17,3 +17,5 @@ Psexec64.exe -accepteula \\rdc02.comply.com c:\windows\rs.exe
 If can't do psexec.exe, then do the impacket way.
 
 Probably need the `impacket-getST` to setup ticket first. As in pen-300 17/18/CHL5.
+
+Actually, I'd prefer doing impacket way.
