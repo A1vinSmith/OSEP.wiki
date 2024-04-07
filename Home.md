@@ -18,4 +18,4 @@ If can't do psexec.exe, then do the impacket way.
 
 Probably need the `impacket-getST` to setup ticket first. As in pen-300 17/18/CHL5.
 
-Actually, I'd prefer doing impacket way.
+Actually, I'd prefer doing impacket way. `Invoke-WMIMethod` if still not working. Pentest notebook has it.
